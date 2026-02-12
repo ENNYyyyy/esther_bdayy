@@ -1,0 +1,181 @@
+@media only screen and (max-width: 900px) {
+  .notes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .media-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media only screen and (max-width: 700px) {
+  .media-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .valentine-header {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 14px 12px 4px;
+  }
+
+  .valentine-header::after {
+    width: 120px;
+  }
+
+  .candle-count-display {
+    margin-top: 90px;
+    padding: 14px 18px 16px;
+  }
+
+  .title-script {
+    font-size: 36px;
+  }
+
+  .title-sub {
+    font-size: 14px;
+  }
+
+  .cake {
+    width: 210px;
+    height: 170px;
+    margin-top: 18px;
+  }
+
+  .plate {
+    width: 230px;
+    height: 95px;
+    bottom: -10px;
+    left: -10px;
+  }
+
+  .layer {
+    width: 210px;
+    height: 85px;
+  }
+
+  .icing {
+    width: 200px;
+    height: 78px;
+    top: 3px;
+    left: 5px;
+  }
+
+  .drip {
+    width: 42px;
+    height: 50px;
+  }
+
+  .drip1 {
+    top: 46px;
+    left: 4px;
+    height: 40px;
+    width: 34px;
+  }
+
+  .drip2 {
+    top: 60px;
+    left: 160px;
+  }
+
+  .drip3 {
+    top: 46px;
+    left: 68px;
+    width: 68px;
+  }
+
+  .candle {
+    width: 10px;
+    height: 30px;
+    margin-left: -6px;
+    top: -18px;
+  }
+
+  .candle:before {
+    width: 10px;
+    height: 5px;
+  }
+
+  .flame {
+    width: 8px;
+    height: 20px;
+    top: -28px;
+    margin-left: -6px;
+  }
+
+  .controls {
+    margin: 14px auto 6px;
+  }
+
+  .controls button {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .instruction-toggle {
+    font-size: 12px;
+    padding: 9px 18px;
+  }
+
+  .instruction-content {
+    font-size: 14px;
+  }
+
+  .modal-content {
+    width: 94%;
+    margin: 18% auto;
+    padding: 16px;
+  }
+
+  .notes-section {
+    margin: 18px 14px 50px;
+    padding: 18px 16px 20px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .notes-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .note-card {
+    padding: 14px 16px 16px;
+    font-size: 14px;
+  }
+
+  .media-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+    padding: 6px;
+  }
+
+  .media-gallery a {
+    padding: 4px;
+  }
+
+  .balloon {
+    width: 80px;
+    height: 110px;
+    top: -120px;
+  }
+
+  .rope-svg {
+    width: 18px;
+    height: 50px;
+    bottom: -50px;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .candle-count-display {
+    margin-top: 78px;
+  }
+
+  .media-gallery {
+    grid-template-columns: 1fr;
+  }
+}
